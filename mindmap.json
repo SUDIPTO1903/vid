@@ -1,0 +1,63 @@
+{
+  "central": "Exploring Reese's Pieces",
+  "nodes": [
+    {
+      "id": "candy",
+      "label": "Candy",
+      "summary": "Reviewing Reese's Pieces and its versatility with candy.",
+      "parent": null
+    },
+    {
+      "id": "uses",
+      "label": "Uses",
+      "summary": "Creative ways to use Reese's Pieces beyond just eating.",
+      "parent": "candy"
+    },
+    {
+      "id": "coaster",
+      "label": "Coaster",
+      "summary": "Using Reese's Pieces as a protective coaster for tables.",
+      "parent": "uses"
+    },
+    {
+      "id": "accessory",
+      "label": "Accessory",
+      "summary": "Wearing Reese's Pieces as a trendy jewelry accessory.",
+      "parent": "uses"
+    },
+    {
+      "id": "life-saving",
+      "label": "Life-Saving",
+      "summary": "Exploring how Reese's Pieces can potentially save lives.",
+      "parent": "uses"
+    },
+    {
+      "id": "eating",
+      "label": "Eating",
+      "summary": "Enjoying Reese's Pieces after it has served its purpose.",
+      "parent": "candy"
+    }
+  ],
+  "edges": [
+    [
+      "candy",
+      "uses"
+    ],
+    [
+      "candy",
+      "eating"
+    ],
+    [
+      "uses",
+      "coaster"
+    ],
+    [
+      "uses",
+      "accessory"
+    ],
+    [
+      "uses",
+      "life-saving"
+    ]
+  ]
+}
